@@ -1,0 +1,6 @@
+{
+  "name": "clawd-strife",
+  "version": "0.1.0",
+  "description": "Clawd dressed as a spiky-haired swordsman above the prompt: he fights soldiers while the agent works, levels up with the tokens the session generates, and rests with his sword on his shoulder.",
+  "types": "./types/index.d.ts"
+}

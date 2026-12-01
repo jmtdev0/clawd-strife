@@ -1,0 +1,5 @@
+{
+  "name": "clawd-strife",
+  "owner": { "name": "jmtdev0" },
+  "plugins": [{ "name": "clawd-strife", "source": "./" }]
+}
