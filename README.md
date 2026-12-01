@@ -9,12 +9,16 @@ A Claude Code mod that puts Clawd, dressed as a spiky-haired swordsman, in the b
 - **At rest** he walks across a meadow by day with the sword on his shoulder. A butterfly perches on the tip of his sword now and then, and if you leave him alone for two minutes he plants the sword, sits down and falls asleep. A new turn wakes him with a start.
 - **He levels up** with the output tokens the model generates, quickly at first and slower after (level 2 at 1,200 tokens, 10 at 97,200, 99 at about 11.5 million). The count is kept in the mod's own store, so the level is shared by every session and survives restarts. Hover over him to see his level and tokens.
 
-| | |
-| --- | --- |
-| ![Clawd swinging his sword at a soldier in the city at night](media/city.png) | ![Clawd resting in the meadow with a butterfly on the tip of his sword](media/meadow.png) |
-| While the agent works | At rest, with a butterfly on the sword |
-| ![Clawd raising his sword in a victory pose under a gold LV UP! banner](media/levelup.png) | ![Clawd asleep beside his planted sword](media/asleep.png) |
-| Victory pose and level up | Asleep after two minutes alone |
+<table>
+  <tr>
+    <td><img src="media/city.png" alt="Clawd swinging his sword at a soldier in the city at night"><br>While the agent works</td>
+    <td><img src="media/meadow.png" alt="Clawd resting in the meadow with a butterfly on the tip of his sword"><br>At rest, with a butterfly on the sword</td>
+  </tr>
+  <tr>
+    <td><img src="media/levelup.png" alt="Clawd raising his sword in a victory pose under a gold LV UP! banner"><br>Victory pose and level up</td>
+    <td><img src="media/asleep.png" alt="Clawd asleep beside his planted sword"><br>Asleep after two minutes alone</td>
+  </tr>
+</table>
 
 Everything is pixel art drawn as SVG by the mod's code. It draws on the desktop app, the editor and the mobile app; the terminal is left alone. With reduced motion turned on in the system, he holds still.
 
