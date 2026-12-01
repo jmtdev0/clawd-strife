@@ -2,10 +2,19 @@
 
 A Claude Code mod that puts Clawd, dressed as a spiky-haired swordsman, in the band above the prompt.
 
+![Clawd fighting soldiers in the city while the agent works, filling his gauge and landing a leaping slash on a squad](media/fight.gif)
+
 - **While the agent works** he stands his ground in a city at night and fights soldiers in blue uniforms that march in one after another. A gauge over his head fills and, when it is full, he leaps and lands a big slash on a whole squad.
 - **When a turn ends** he strikes a short victory pose.
 - **At rest** he walks across a meadow by day with the sword on his shoulder. A butterfly perches on the tip of his sword now and then, and if you leave him alone for two minutes he plants the sword, sits down and falls asleep. A new turn wakes him with a start.
 - **He levels up** with the output tokens the model generates, quickly at first and slower after (level 2 at 1,200 tokens, 10 at 97,200, 99 at about 11.5 million). The count is kept in the mod's own store, so the level is shared by every session and survives restarts. Hover over him to see his level and tokens.
+
+| | |
+| --- | --- |
+| ![Clawd swinging his sword at a soldier in the city at night](media/city.png) | ![Clawd resting in the meadow with a butterfly on the tip of his sword](media/meadow.png) |
+| While the agent works | At rest, with a butterfly on the sword |
+| ![Clawd raising his sword in a victory pose under a gold LV UP! banner](media/levelup.png) | ![Clawd asleep beside his planted sword](media/asleep.png) |
+| Victory pose and level up | Asleep after two minutes alone |
 
 Everything is pixel art drawn as SVG by the mod's code. It draws on the desktop app, the editor and the mobile app; the terminal is left alone. With reduced motion turned on in the system, he holds still.
 

@@ -1,7 +1,7 @@
 # Changelog
 
 ### 01/12/2026
-* Published as a marketplace repository (jmtdev0/clawd-strife), with a README, an MIT license and, in `extras/`, a `/clawd-strife` skill that loads the mod into a single session.
+* Published as a marketplace repository (jmtdev0/clawd-strife), with a README, an MIT license and, in `extras/`, a `/clawd-strife` skill that loads the mod into a single session. The README shows a GIF of the fight and four captures (the city, the meadow with the butterfly, the level-up and sleep), rendered from the mod's own SVG in headless Chrome with every animation seeked to a chosen moment.
 * Levelling is three times slower: 1,200 tokens per step instead of 400 (level 2 at 1,200 tokens, 5 at 19,200, 10 at 97,200, 99 at about 11.5 million).
 * The level survives sessions, days and restarts: the token count is kept in the mod's own store (`$.store`), which every session reads at its start and every model response adds to. A count from before this change, held in the session's state, was carried over. Fourteen tests, one simulating a saved count, a session adding to it and a new session picking it up.
 
